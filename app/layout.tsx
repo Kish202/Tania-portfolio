@@ -1,9 +1,5 @@
-'use client'
-import { Inter } from "@next/font/google";
-import { ThemeProvider } from "next-themes";
+import Providers from "./providers";
 import "./globals.css";
-
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "Tania's Portfolio",
@@ -17,12 +13,11 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
-        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
+      <body className="font-sans">
+        <Providers>
           {children}
-        </ThemeProvider>
+        </Providers>
       </body>
     </html>
   );
 }
-
