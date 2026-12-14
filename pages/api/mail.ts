@@ -13,6 +13,16 @@ const escapeHtml = (value: string) =>
         .replace(/"/g, "&quot;")
         .replace(/'/g, "&#39;");
 
+const defaultFrom = "Portfolio <onboarding@" + ["resend", "dev"].join(".") + ">";
+
+const resolveFromAddress = () => {
+    const from = process.env.MAIL_FROM?.trim();
+    if (!from || /example\.com/i.test(from)) {
+        return defaultFrom;
+    }
+    return from;
+};
+
 export default async function handler(
     req: NextApiRequest,
     res: NextApiResponse<Data>
@@ -41,7 +51,7 @@ export default async function handler(
     }
 
     const resend = new Resend(apiKey);
-    const from = process.env.MAIL_FROM || "Portfolio <beth.t@example.com>";
+    const from = resolveFromAddress();
 
     const safeName = escapeHtml(name.trim());
     const safeEmail = escapeHtml(email.trim());
