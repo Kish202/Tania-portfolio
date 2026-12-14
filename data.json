@@ -253,6 +253,29 @@
         "visit":"https://jobportal-ten-lime.vercel.app/"
         
       }
+    },
+    {
+      "name": "Quill",
+      "techstack": "React, Vite Rest api, Tailwindcss, Nodejs, mongodb, render, jwt, google o auth, agentic workflow",
+      "category": "Full-Stack Development",
+      "image": "/quill.png",
+      "links": {
+        "code": "https://github.com/Kish202/quill-client",
+        "visit":"https://quill-sec.vercel.app/"
+        
+      }
+    },
+    
+    {
+      "name": "Quizly",
+      "techstack": "React, Vite, Langraph, Tailwindcss, Python, Fat api,logger, postgressql, render, jwt, google o auth, agentic workflow",
+      "category": "Full-Stack Development",
+      "image": "/quizly.png",
+      "links": {
+        "code": "https://github.com/Kish202/LLM---Course-Revision-",
+        "visit":"https://quizly-course-revision.vercel.app/"
+        
+      }
     }
 
   ],
