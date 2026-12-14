@@ -1,6 +1,6 @@
 {
   "main": {
-    "name": "Tania",
+    "name": "Taniah",
     "shortDesc": "Blasting through the tech galaxy with JavaScript thrusters, React shields, and an engine powered by MongoDB, Express, Node.js, TypeScript, and Next.js — decoding Machine Learning mysteries one cosmic challenge at a time.",
     "titles": [
       "Machine Learning Enthusiast",
@@ -275,6 +275,16 @@
         "code": "https://github.com/Kish202/LLM---Course-Revision-",
         "visit":"https://quizly-course-revision.vercel.app/"
         
+      }
+    },
+    {
+      "name": "Recipe Vault",
+      "techstack": "React, Vite, Tailwind CSS, React Router",
+      "category": "Frontend Development",
+      "image": "/RecipeVault.png",
+      "links": {
+        "code": "https://github.com/Kish202/RecipeVault",
+        "visit":"https://recipe-vault-cyan.vercel.app/"
       }
     }
 

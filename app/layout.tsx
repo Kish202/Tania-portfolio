@@ -2,7 +2,7 @@ import Providers from "./providers";
 import "./globals.css";
 
 export const metadata = {
-  title: "Tania's Portfolio",
+  title: "Taniah's Portfolio",
   description: "Software Developer & ML Enthusiast",
 };
 
